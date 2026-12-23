@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manal-allahham-lawyer.github.io/sitemap.xml
